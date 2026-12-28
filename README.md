@@ -1,81 +1,90 @@
-\<h1 align="center">VANSH CHOWDHURY\</h1>
+ <div align="center">
 
-\<p align="center">   \<img src="assets/pfp-animated.gif" width="180" alt="Animated profile avatar"/> \</p>
+<img src="assets/pfp-animated.gif" width="170" alt="Animated profile avatar"/>
 
-\<p align="center">   \<b>AI/ML DEVELOPER • CHESS ENTHUSIAST • F1 FAN\</b> \</p>
+# Hey, I'm Vansh Chowdhury 👋
 
-\<p align="center">
-&#x20; THINK STRATEGICALLY. MOVE FEARLESSLY.
-\</p>
+**AI/ML Engineer | Computer Science Undergraduate | Developer**
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/vansh-chowdhury/](https://www.linkedin.com/in/vansh-chowdhury/)">LINKEDIN\</a> •
-&#x20; \<a href="[https://github.com/itsvnsh](https://github.com/itsvnsh)">GITHUB\</a> •
-&#x20; \<a href="[https://instagram.com/vansh.io](https://instagram.com/vansh.io)">INSTAGRAM\</a> •
-&#x20; \<a href="mailto\:vanshchowdhury2008\@gmail.com">EMAIL\</a>
-\</p>
+Building intelligent systems, experimenting with AI, and solving real-world problems through code.
+
+[LinkedIn](https://www.linkedin.com/in/vansh-chowdhury/) · [Instagram](https://instagram.com/vansh.io) · [X](https://x.com/Vnsh_07) · [Email](mailto:vanshchowdhury2008@gmail.com)
+
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="assets/f1-car.gif" width="100%" alt="F1 car racing animation"/>
-\</p>
+### About Me
+
+- 🎓 B.Tech CSE (AI & ML) at Graphic Era University.
+- 📚 Pursuing BS in Data Science from IIT Madras.
+- 🤖 Interested in Machine Learning, Deep Learning, Computer Vision and Backend Engineering.
+- 💻 Currently exploring production-ready AI applications and scalable backend systems.
+- 🏎️ F1 enthusiast and chess enjoyer.
+
+### Tech Stack
+
+**Languages**
+
+Python · Java · C++ · C · JavaScript · SQL
+
+**AI / ML**
+
+PyTorch · Scikit-learn · TensorFlow · OpenCV · NumPy · Pandas · CNNs · Computer Vision
+
+**Backend & Tools**
+
+FastAPI · Flask · REST APIs · MySQL · Docker · Git · GitHub · Jupyter · Google Colab
+
+**Core CS**
+
+Data Structures & Algorithms · DBMS · Operating Systems · OOP
+
+### Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [U-Net Car Segmentation](https://github.com/itsvnsh/U-Net-Car-Segmentation-Image-Segmentation) | Semantic segmentation on the Carvana dataset, achieving 0.94 Dice score. | PyTorch, U-Net, Flask |
+| [AASRA-AI](https://github.com/itsvnsh) | Speech emotion classification using MFCC features and SVM. | Python, SVM, FastAPI, Docker |
+| EmergencySOS | Hospital routing with transactional resource allocation and scheduling. | Python, MySQL, Flask |
+| Human Pose Estimation | Real-time pose estimation and keypoint visualization. | YOLO26, OpenCV |
+
+### Experience
+
+**AI-Assisted Full Stack Web Development Intern**  
+TBI, Graphic Era University · Dec 2026 – Present
+
+**AI & Data Analytics Intern**  
+InAmigos Foundation · Jun 2026
+
+### Education
+
+- **Graphic Era University** — B.Tech Computer Science & Engineering (AI & ML), 2024–2028
+- **IIT Madras** — BS Data Science, 2024–Present
+
+### Achievements
+
+- 🏆 Winner — Sangyan Hackathon, 2026.
+- 💡 Contributed to a patent involving eco-friendly Holi colours.
+- 🧩 Solved 76+ LeetCode problems.
+- ☁️ Completed IIT Madras BS Foundation coursework.
 
 ---
 
-\<h2 align="center">♟ THE CHESS CORNER\</h2>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="assets/chess-game.gif" width="380" alt="Animated chess match"/>
-\</p>
+### Beyond Code
 
-\<p align="center">
-&#x20; \<i>Every move matters.\</i>
-\</p>
+<img src="assets/f1-car.gif" width="100%" alt="F1 racing animation"/>
 
----
+**A little chess between coding sessions ♟️**
 
-\<h2 align="center">ABOUT ME\</h2>
+<img src="assets/chess-game.gif" width="380" alt="Paul Morphy Opera Game animation"/>
 
-\<p align="center">   Computer Science undergraduate pursuing AI/ML and Data Science.\<br/>   Interested in building intelligent systems and solving real-world problems. \</p>
-
-\<p align="center">   B.Tech CSE (AI & ML) — Graphic Era University\<br/>   BS Data Science — IIT Madras \</p>
+*Paul Morphy vs. Duke of Brunswick and Count Isouard — The Opera Game (1858)*
 
 ---
 
-\<h2 align="center">TECH STACK\</h2>
+*Building. Learning. Improving. Repeating.*
 
-\<p align="center">   \<b>LANGUAGES\</b>\<br/>   Python • Java • C++ • C • JavaScript • SQL \</p>
-
-\<p align="center">   \<b>AI / ML\</b>\<br/>   PyTorch • Scikit-learn • OpenCV • TensorFlow • NumPy • Pandas \</p>
-
-\<p align="center">
-&#x20; \<b>BACKEND & TOOLS\</b>\<br/>
-&#x20; FastAPI • Flask • MySQL • Docker • Git • GitHub
-\</p>
-
----
-
-\<h2 align="center">SELECTED PROJECTS\</h2>
-
-\<p align="center">
-&#x20; \<b>U-NET CAR SEGMENTATION\</b>\<br/>
-&#x20; Semantic image segmentation using PyTorch and U-Net.\<br/>
-&#x20; \<i>0.94 Dice Score\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<b>AASRA-AI\</b>\<br/>
-&#x20; Speech emotion classification using machine learning and audio features.
-\</p>
-
-\<p align="center">
-&#x20; \<b>EMERGENCYSOS\</b>\<br/>
-&#x20; Transaction-safe hospital resource allocation and emergency routing.
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<i>BUILDING. LEARNING. IMPROVING. REPEATING.\</i>
-\</p>
+</div>
